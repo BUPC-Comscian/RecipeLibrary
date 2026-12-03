@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- PAGE TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DRINK RECIPES"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:gravity="center"
+            android:paddingTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover your favorite cafe-style drinks"
+            android:textSize="14sp"
+            android:textColor="#795548"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- SEARCH BOX -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search drink recipes"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:boxCornerRadiusTopStart="14dp"
+            app:boxCornerRadiusTopEnd="14dp"
+            app:boxCornerRadiusBottomStart="14dp"
+            app:boxCornerRadiusBottomEnd="14dp"
+            app:boxStrokeColor="#2E7D32"
+            app:endIconMode="clear_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtSearchDrinks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:inputType="text"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+        <!-- ADD NEW DRINK -->
+        <Button
+            android:id="@+id/btnAddDrink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+  ADD NEW DRINK RECIPE"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#212121"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="18dp"
+            android:minHeight="52dp"
+            android:padding="12dp"/>
+
+
+
+        <!-- SPANISH LATTE -->
+        <Button
+            android:id="@+id/btnSpanishLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Spanish Latte"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtSpanishLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Milk • Sweet and creamy"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- AMERICANO -->
+        <Button
+            android:id="@+id/btnAmericano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Americano"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtAmericano"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Water • Bold coffee"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- CAPPUCCINO -->
+        <Button
+            android:id="@+id/btnCappuccino"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cappuccino"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtCappuccino"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Steamed milk • Milk foam"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- CAFE LATTE -->
+        <Button
+            android:id="@+id/btnCafeLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cafe Latte"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtCafeLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Steamed milk • Smooth and creamy"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- CARAMEL LATTE -->
+        <Button
+            android:id="@+id/btnCaramelLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Caramel Latte"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtCaramelLatte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Milk • Caramel"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- MOCHA -->
+        <Button
+            android:id="@+id/btnMocha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mocha"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#339937"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtMocha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espresso • Milk • Chocolate"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- MY ADDED DRINKS TITLE -->
+        <TextView
+            android:id="@+id/txtMyAddedDrinksTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MY ADDED DRINKS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- MESSAGE WHEN THERE ARE NO CUSTOM DRINKS -->
+        <TextView
+            android:id="@+id/txtNoAddedDrinks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your newly added drink recipes will appear here."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- CUSTOM DRINKS WILL BE ADDED HERE -->
+        <LinearLayout
+            android:id="@+id/layoutAddedDrinks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="30dp"/>
+    </LinearLayout>
+
+</ScrollView>

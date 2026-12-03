@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- PAGE TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT US"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:gravity="center"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Developer and Project Information"
+            android:textSize="14sp"
+            android:textColor="#607D8B"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="25dp"/>
+
+
+        <!-- PROFILE PHOTO SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="25dp">
+
+            <ImageView
+                android:id="@+id/imgProfile"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="#DCE6F2"
+                android:padding="10dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profile_photo"
+                android:contentDescription="Developer Profile Photo"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Developer Profile"
+                android:textSize="13sp"
+                android:textColor="#607D8B"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+
+        <!-- DEVELOPER SECTION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DEVELOPER"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- NAME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NEIL BORIS C. BALTAZAR"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:padding="10dp"/>
+
+        <!-- COURSE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bachelor of Science in Computer Science - 2A"
+            android:textSize="15sp"
+            android:textColor="#455A64"
+            android:gravity="center"
+            android:padding="5dp"/>
+
+        <!-- SCHOOL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bicol University - Polangui Campus"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:gravity="center"
+            android:padding="5dp"/>
+
+
+        <!-- ABOUT ME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT ME"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A Computer Science student who is passionate about expanding his knowledge of computer technology and applying these skills to his business-minded goals and future endeavors."
+            android:textSize="15sp"
+            android:textColor="#424242"
+            android:lineSpacingExtra="5dp"
+            android:gravity="start"
+            android:padding="15dp"
+            android:background="#FFFFFF"/>
+
+
+        <!-- ABOUT THE APPLICATION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT THE APPLICATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recipe Library is an Android application designed to provide a collection of cafe-style drink and snack recipes. Users can browse different recipes, view their ingredients, and follow their preparation instructions."
+            android:textSize="15sp"
+            android:textColor="#424242"
+            android:lineSpacingExtra="5dp"
+            android:gravity="start"
+            android:padding="15dp"
+            android:background="#FFFFFF"/>
+
+
+        <!-- PROJECT INFORMATION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PROJECT INFORMATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Project"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Development and Emerging Technologies"
+            android:textSize="15sp"
+            android:textColor="#173B67"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bicol University - Polangui Campus"
+            android:textSize="14sp"
+            android:textColor="#607D8B"
+            android:gravity="center"
+            android:paddingBottom="15dp"/>
+
+
+        <!-- TECHNOLOGY USED -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APPLICATION TECHNOLOGY"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Java  •  XML  •  SQLite  •  Android Studio"
+            android:textSize="15sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

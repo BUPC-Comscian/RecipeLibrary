@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/drinksFragment">
+
+    <fragment
+        android:id="@+id/drinksFragment"
+        android:name="com.example.recipelibrary.DrinksFragment"
+        android:label="Drinks" />
+
+    <fragment
+        android:id="@+id/snacksFragment"
+        android:name="com.example.recipelibrary.SnacksFragment"
+        android:label="Snacks" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.recipelibrary.AboutFragment"
+        android:label="About Us" />
+
+</navigation>

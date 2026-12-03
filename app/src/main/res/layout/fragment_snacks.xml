@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F3"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- PAGE TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SNACK RECIPES"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#B23A2B"
+            android:gravity="center"
+            android:paddingTop="10dp"/>
+
+        <!-- PAGE SUBTITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover delicious cafe-style snacks"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- SEARCH BOX -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search snack recipes"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            app:boxCornerRadiusTopStart="14dp"
+            app:boxCornerRadiusTopEnd="14dp"
+            app:boxCornerRadiusBottomStart="14dp"
+            app:boxCornerRadiusBottomEnd="14dp"
+            app:boxStrokeColor="#D84315"
+            app:endIconMode="clear_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtSearchSnacks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:inputType="text"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ADD NEW SNACK -->
+        <Button
+            android:id="@+id/btnAddSnack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+  ADD NEW SNACK RECIPE"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#212121"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="18dp"
+            android:minHeight="52dp"
+            android:padding="12dp"/>
+
+        <!-- DEFAULT RECIPES TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DEFAULT RECIPES"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#B23A2B"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- MOZZARELLA PIZZA -->
+        <Button
+            android:id="@+id/btnMozzarellaPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mozzarella Pizza"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtMozzarellaPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pizza • Mozzarella • Tomato Sauce"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- CHEESE BURGER -->
+        <Button
+            android:id="@+id/btnCheeseBurger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cheese Burger"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtCheeseBurger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Burger • Beef • Cheese"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- KOREAN CREAM CHEESE GARLIC BUNS -->
+        <Button
+            android:id="@+id/btnKoreanGarlicBuns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Korean Cream Cheese Garlic Buns"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtKoreanGarlicBuns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bread • Cream Cheese • Garlic"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- PEPPERONI PIZZA -->
+        <Button
+            android:id="@+id/btnPepperoniPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pepperoni Pizza"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtPepperoniPizza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pizza • Pepperoni • Cheese"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- FRENCH FRIES -->
+        <Button
+            android:id="@+id/btnFrenchFries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="French Fries"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtFrenchFries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Potato • Salt • Seasoning"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="5dp"/>
+
+
+        <!-- CHICKEN BURGER -->
+        <Button
+            android:id="@+id/btnChickenBurger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chicken Burger"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D84315"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"/>
+
+        <TextView
+            android:id="@+id/txtChickenBurger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chicken • Bun • Cheese • Vegetables"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- MY ADDED SNACKS TITLE -->
+        <TextView
+            android:id="@+id/txtMyAddedSnacksTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MY ADDED SNACKS"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#B23A2B"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- MESSAGE WHEN THERE ARE NO CUSTOM SNACKS -->
+        <TextView
+            android:id="@+id/txtNoAddedSnacks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your newly added snack recipes will appear here."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- CUSTOM SNACK RECIPES WILL BE ADDED HERE -->
+        <LinearLayout
+            android:id="@+id/layoutAddedSnacks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
